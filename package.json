@@ -20,7 +20,7 @@
   ],
   "scripts": {
     "dev": "tsx watch src/index.ts",
-    "build": "tsc",
+    "build": "echo \"claude-flow ships prebuilt v3 packages under v3/@claude-flow/*/dist; no root compile step\"",
     "test": "vitest",
     "test:ui": "vitest --ui",
     "test:security": "vitest run v3/__tests__/security/",
